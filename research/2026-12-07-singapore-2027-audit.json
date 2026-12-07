@@ -1,0 +1,91 @@
+{
+  "status": "NOT_VERIFIED",
+  "source": "ragibkl/simplesolat-data",
+  "officialPdf": "https://isomer-user-content.by.gov.sg/48/01b5692f-0f2c-44cb-b2bb-dbae0d4c4583/Prayer%20Timetable%202027.pdf",
+  "blocker": "Official PDF could not be opened; secondary sample is not official verification.",
+  "year": 2027,
+  "months": [
+    {
+      "m": "2027-01",
+      "sha": "26eb2f823038ddce7a0c14cff7a6abe0af11c5a3",
+      "count": 31,
+      "provisional": 31
+    },
+    {
+      "m": "2027-02",
+      "sha": "dcb5a66343a7420765e6982d3a449fe8fb0c45e4",
+      "count": 28,
+      "provisional": 28
+    },
+    {
+      "m": "2027-03",
+      "sha": "d5d1d2e3c2b5045b422db096521876b8f2332f60",
+      "count": 31,
+      "provisional": 31
+    },
+    {
+      "m": "2027-04",
+      "sha": "79941659b4f43e428d7ed05337f200301c1429a0",
+      "count": 30,
+      "provisional": 30
+    },
+    {
+      "m": "2027-05",
+      "sha": "a0567e376ac255ef1060a381e2b9e164df341aaf",
+      "count": 31,
+      "provisional": 31
+    },
+    {
+      "m": "2027-06",
+      "sha": "22398bba8d66af97b000ebf8f6a9f3ca36af54c0",
+      "count": 30,
+      "provisional": 30
+    },
+    {
+      "m": "2027-07",
+      "sha": "5ba9bb84affe01bd1c9de5eb302405a3ced056b8",
+      "count": 31,
+      "provisional": 31
+    },
+    {
+      "m": "2027-08",
+      "sha": "4b9c128b4cda3c8eb123ce9055b08154606709d2",
+      "count": 31,
+      "provisional": 31
+    },
+    {
+      "m": "2027-09",
+      "sha": "0057451b8d3f0853ac71f1643545a66ccf6e0c28",
+      "count": 30,
+      "provisional": 30
+    },
+    {
+      "m": "2027-10",
+      "sha": "20486aa731886ad470942e13db8c3ec03db784cd",
+      "count": 31,
+      "provisional": 31
+    },
+    {
+      "m": "2027-11",
+      "sha": "d31ab1024a2aacca930db9fed186388a7256bc8a",
+      "count": 30,
+      "provisional": 30
+    },
+    {
+      "m": "2027-12",
+      "sha": "ad5bb07b4100d5764391659e42b0eb9993259c2b",
+      "count": 31,
+      "provisional": 31
+    }
+  ],
+  "rows": 365,
+  "bad": 0,
+  "duplicates": 0,
+  "missing": [],
+  "secondarySample": {
+    "source": "https://simplyislam.sg/calendar2027/",
+    "count": 60,
+    "max": 0,
+    "exact": 60
+  }
+}
