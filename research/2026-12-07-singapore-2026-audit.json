@@ -1,0 +1,90 @@
+{
+  "status": "NOT_VERIFIED",
+  "source": "ragibkl/simplesolat-data",
+  "officialReference": "https://data.gov.sg/datasets/d_d441e7242e78efc566024dd5b0d9829c/view",
+  "blocker": "Full official original retrieval unavailable. Only first ten dates independently compared.",
+  "year": 2026,
+  "months": [
+    {
+      "m": "2026-01",
+      "sha": "befd97da951ac5c928caddbb0cc174931509a9ec",
+      "count": 31,
+      "provisional": 0
+    },
+    {
+      "m": "2026-02",
+      "sha": "df9c029ce226d859004f3a9ca78c0a0b308263ae",
+      "count": 28,
+      "provisional": 0
+    },
+    {
+      "m": "2026-03",
+      "sha": "b5c8ddac33924e99ae29617b0488cfc50be4dc58",
+      "count": 31,
+      "provisional": 0
+    },
+    {
+      "m": "2026-04",
+      "sha": "4c37d957a0931458e4c0754b266ffcaf704668de",
+      "count": 30,
+      "provisional": 0
+    },
+    {
+      "m": "2026-05",
+      "sha": "5bc9d86fc08501a0cba9351adaf2e6675af63942",
+      "count": 31,
+      "provisional": 0
+    },
+    {
+      "m": "2026-06",
+      "sha": "3912f335b44f0b4dcad9c82e7182aa78ff16be3b",
+      "count": 30,
+      "provisional": 0
+    },
+    {
+      "m": "2026-07",
+      "sha": "675d0a47f8436b8859afacb83add2bd9cc3498b1",
+      "count": 31,
+      "provisional": 0
+    },
+    {
+      "m": "2026-08",
+      "sha": "9c9e8e5313f8b48a68a4e9510a19524ece6762da",
+      "count": 31,
+      "provisional": 0
+    },
+    {
+      "m": "2026-09",
+      "sha": "551d0cfe978154ec70b850a7a01dc5f1bc5fcbd2",
+      "count": 30,
+      "provisional": 0
+    },
+    {
+      "m": "2026-10",
+      "sha": "a13bc4a8dd677f887be93bdb778a62f4cbd063b5",
+      "count": 31,
+      "provisional": 0
+    },
+    {
+      "m": "2026-11",
+      "sha": "6b1d0ce64598ef8258e9cc0efa5b74c2703c31d3",
+      "count": 30,
+      "provisional": 0
+    },
+    {
+      "m": "2026-12",
+      "sha": "e49876af3cf92872dc462add52e7ae75a76a90fd",
+      "count": 31,
+      "provisional": 0
+    }
+  ],
+  "rows": 365,
+  "bad": 0,
+  "duplicates": 0,
+  "missing": [],
+  "officialSample": {
+    "count": 60,
+    "max": 0,
+    "exact": 60
+  }
+}
