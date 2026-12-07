@@ -17,6 +17,10 @@ We are developing **Wadhakkir (وَذَكِّرْ)**, a free, ad-free Islamic ap
 - Public API, JSON, CSV, Excel, PDF or official webpage links, with redistribution terms or permission.
 - For comparison with the relevant official reference, a maximum absolute deviation of **2 minutes per prayer** is acceptable. Larger discrepancies require investigation; matching a few days does not establish full-year accuracy. The standard Asr requirement still applies.
 
+## Worldwide country index
+
+Browse the [complete country and territory index](COUNTRIES.md): 198 geographic research requests, plus a global request for additional regions. Contributions are welcome from Muslim communities of any size, including minority communities. No entry is considered verified solely because an issue exists.
+
 ## How to contribute
 
 1. Find your country in [Issues](../../issues) or create a new issue if it is missing.
